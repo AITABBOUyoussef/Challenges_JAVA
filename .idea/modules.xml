@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/MiniATM/MiniATM.iml" filepath="$PROJECT_DIR$/MiniATM/MiniATM.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Nouveau dossier.iml" filepath="$PROJECT_DIR$/.idea/Nouveau dossier.iml" />
+      <module fileurl="file://$PROJECT_DIR$/challeng/challeng.iml" filepath="$PROJECT_DIR$/challeng/challeng.iml" />
+    </modules>
+  </component>
+</project>
